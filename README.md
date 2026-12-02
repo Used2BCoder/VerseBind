@@ -48,9 +48,9 @@ These are all covered step by step in the **rebuild guide** that comes with Vers
 
 1. Go to the [**Releases**](https://github.com/Used2BCoder/VerseBind/releases/latest) page. Under **Assets**, download these **two** files:
    - `versebind_install_1.5.3.py` (the installer)
-   - `Install VerseBind 1.5.3.desktop` (the double-click launcher)
+   - `Install.VerseBind.1.5.3.desktop` (the double-click launcher; GitHub turns the spaces in its name into dots)
 2. Keep the two files **in the same folder** (your Downloads folder is fine).
-3. Open that folder in **Dolphin** and double-click **Install VerseBind 1.5.3**.
+3. Open that folder in **Dolphin** and double-click the launcher. Dolphin may show it as **Install VerseBind 1.5.3** or as **Install.VerseBind.1.5.3.desktop**: it's the same file.
 4. **KDE will ask before running it**, because a file downloaded from the internet isn't marked as a program. Choose the button that **runs** or **executes** it, not "Open".
    If KDE only offers to open it as text, close that window. Then right-click the launcher › **Properties** › **Permissions**, tick **Is executable** (or "Allow executing file as program"), click **OK** and double-click it again.
 5. A window shows the install as it runs (about half a minute). It ends with the setup check: **green** means all is well. If the check found a problem, click **Fix the problems…**. Each fix is explained and asks first.
@@ -62,7 +62,7 @@ These are all covered step by step in the **rebuild guide** that comes with Vers
 python3 ~/Downloads/versebind_install_1.5.3.py
 ```
 
-**Checking the download (optional).** Download `SHA256SUMS` into the same folder too, then run `sha256sum -c SHA256SUMS --ignore-missing` there. Every file should say **OK**.
+**Checking the download (optional).** Download `SHA256SUMS` into the same folder too, then run `sha256sum -c SHA256SUMS --ignore-missing` there. The installer and the source zip should say **OK**. The launcher is skipped, because SHA256SUMS lists it under its original name with spaces. To check it too, run `sha256sum Install.VerseBind.1.5.3.desktop` and compare the result with the launcher's line in SHA256SUMS.
 
 The installer puts the user documents in `~/VerseBind/Version 1.5.3/User Documentation`, as PDF, Word and Markdown files:
 
